@@ -1,5 +1,8 @@
-const express = require("express");
-const router = express.Router();
+const express =
+  require("express");
+
+const router =
+  express.Router();
 
 const {
   createOrder,
@@ -8,18 +11,29 @@ const {
   getUserOrders,
 } = require("../controllers/orderController");
 
-router.post("/create", createOrder);
+// Create Order
+router.post(
+  "/create",
+  createOrder
+);
 
-router.get("/all", getOrders);
+// Get All Orders
+router.get(
+  "/all",
+  getOrders
+);
 
+// Update Order Status
 router.put(
   "/update/:id",
   updateOrderStatus
 );
 
+// Get User Orders
 router.get(
   "/user/:userId",
   getUserOrders
 );
 
-module.exports = router;
+module.exports =
+  router;
